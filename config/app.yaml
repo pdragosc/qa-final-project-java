@@ -1,7 +1,7 @@
 env: qa
 
 service:
-  baseUrl: https://jsonplaceholder.typicode.com
+  baseUrl: https://apps.qualiadept.eu/hapifyme
 
 timeouts:
   connect: 5000
